@@ -1,0 +1,58 @@
+{
+	"folders": [
+		{
+			"name": "AI_VS_CODE",
+			"path": "."
+		},
+		{
+			"name": "Game Assets",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.watcherExclude": {
+			"**/assets/**/*.psd": true,
+			"**/assets/**/*.temp": true,
+			"**/*.psd": true,
+			"**/*.temp": true
+		},
+		"files.associations": {
+			".asset-guidelines.yaml": "yaml"
+		},
+		"explorer.fileNesting.enabled": true,
+		"explorer.fileNesting.patterns": {
+			"*.png": "${capture}_*.png, ${capture}_v*.png",
+			"*.wav": "${capture}_*.wav, ${capture}_v*.wav",
+			"*.jpg": "${capture}_*.jpg, ${capture}_v*.jpg",
+			"*.mp3": "${capture}_*.mp3, ${capture}_v*.mp3"
+		},
+		"files.exclude": {
+			"**/Archive/": true,
+			"**/.DS_Store": true
+		}
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Validate Asset Names",
+				"type": "shell", 
+				"command": "python",
+				"args": ["scripts/validate_assets.py"],
+				"group": "build",
+				"presentation": {
+					"echo": true,
+					"reveal": "always",
+					"focus": false,
+					"panel": "shared"
+				}
+			}
+		]
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-python.python",
+			"redhat.vscode-yaml"
+		]
+	}
+}

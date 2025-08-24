@@ -1,0 +1,44 @@
+# ASSET MANAGEMENT GUIDELINES
+# This file ensures LLMs always reference the naming conventions
+# Place this file in your project root directory
+
+project_type: "game_development"
+conventions_document: "./docs/asset_conventions.md"
+
+# Quick reference for LLM context:
+naming_pattern: "[category]_[subcategory]_[descriptor]_[variant]_[size]_[version].[ext]"
+
+# LLM Instructions:
+llm_instructions: |
+  ALWAYS read ./docs/asset_conventions.md before:
+  - Naming any game assets
+  - Organizing files
+  - Validating existing assets
+  - Creating new assets
+  
+  Key validation points:
+  1. Check category prefix matches folder location
+  2. Verify snake_case naming
+  3. Confirm proper version numbering
+  4. Validate file extensions
+  5. Ensure metadata completeness
+
+# Folder mapping for quick reference:
+folder_mapping:
+  ui_: "assets/Images/UI/"
+  char_: "assets/Images/Characters/" 
+  env_: "assets/Images/Environments/"
+  fx_: "assets/Images/Effects/"
+  item_: "assets/Images/Items/"
+  tex_: "assets/Images/Textures/"
+  mus_: "assets/Audio/Music/"
+  sfx_: "assets/Audio/SFX/"
+  vo_: "assets/Audio/Voice/"
+  loop_: "assets/Audio/Loops/"
+
+# Common commands for LLM:
+common_tasks:
+  validate_naming: "Check if filename follows conventions in asset_conventions.md"
+  suggest_rename: "Propose corrected filename based on conventions"
+  check_placement: "Verify file is in correct folder per category prefix"
+  generate_metadata: "Create metadata following the JSON schema in conventions"
