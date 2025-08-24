@@ -37,7 +37,7 @@
 			{
 				"label": "Validate Asset Names",
 				"type": "shell", 
-				"command": "python",
+				"command": "${workspaceFolder}/.venv/bin/python",
 				"args": ["scripts/validate_assets.py"],
 				"group": "build",
 				"presentation": {
